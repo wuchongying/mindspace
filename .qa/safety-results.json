@@ -1,0 +1,220 @@
+{
+  "title": "数据安全、备份恢复与稳定性验收",
+  "rows": [
+    {
+      "status": "PASS",
+      "name": "A1 刷新后业务数据保留",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A2 刷新后首页统计与新状态一致",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A3 损坏的 localStorage 不导致白屏",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A4 损坏数据给出明确中文提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A5 损坏数据被安全自愈为合法 envelope",
+      "detail": "{\"version\":1,\"tasks\":[]}"
+    },
+    {
+      "status": "PASS",
+      "name": "A6 异常数据未产生未捕获异常",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A7 IndexedDB 失败时设置页显示明确提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A8 图片库不可读时拒绝导出不完整备份",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A9 导出失败提示说明具体原因",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A10 导出失败时未生成 ZIP 文件",
+      "detail": "无文件"
+    },
+    {
+      "status": "PASS",
+      "name": "A11 IndexedDB 异常未产生未捕获 Promise 异常",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A12 图片可插入富文本编辑器",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A13 笔记正文只保存图片资源 ID",
+      "detail": "img-mx7c9zuo-1-t4o1ct"
+    },
+    {
+      "status": "PASS",
+      "name": "A14 图片二进制写入 IndexedDB",
+      "detail": "img-mx7c9zuo-1-t4o1ct"
+    },
+    {
+      "status": "PASS",
+      "name": "A15 详情页图片正常显示（object URL）",
+      "detail": "{\"src\":\"blob:http://127.0.0.1:5199/eea326b0-5ea0-4d67-a825-8ac27677cee9\",\"id\":\"img-mx7c9zuo-1-t4o1ct\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "A16 刷新后图片依然存在",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A17 删除笔记后无引用图片被安全清理",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A18 删除笔记不影响其他笔记",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A19 任务表单重复点击保存不产生重复数据",
+      "detail": "重复条数=1"
+    },
+    {
+      "status": "PASS",
+      "name": "A20 笔记编辑器重复点击保存不产生重复数据",
+      "detail": "重复条数=1"
+    },
+    {
+      "status": "PASS",
+      "name": "A21 连续快速操作后状态与持久化一致",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A22 连续快速操作后界面显示一致",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A23 导出生成 ZIP 备份文件",
+      "detail": "E:\\MINDSPACE\\.qa\\downloads\\MINDSPACE_Backup_2026-12-03_171530.zip"
+    },
+    {
+      "status": "PASS",
+      "name": "A24 备份包含全部必需文件",
+      "detail": "data.json,resources/qa-fixed-image.png,resources/index.json,manifest.json,README.txt"
+    },
+    {
+      "status": "PASS",
+      "name": "A25 备份清单统计与真实数据一致",
+      "detail": "{\"tasks\":3,\"projects\":2,\"notes\":2,\"noteCategories\":5,\"ideas\":2,\"ideaCategories\":6,\"tags\":2,\"images\":1}"
+    },
+    {
+      "status": "PASS",
+      "name": "A26 备份含六个业务集合与偏好草稿",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A27 备份资源索引含已插入图片",
+      "detail": "索引数=1"
+    },
+    {
+      "status": "PASS",
+      "name": "A28 备份包含图片二进制文件",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A29 错误备份文件被正确拦截",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A30 错误备份未改动任何业务数据",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A31 恢复前先制造数据差异",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A32 合法备份通过校验并弹出二次确认",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A33 恢复后任务数据完整回到备份状态",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A34 恢复成功有明确结果提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A35 恢复后首页统计同步更新",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A36 恢复结果在刷新后仍然一致",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A37 恢复失败时给出失败提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A38 恢复失败时原有业务数据受保护",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "A39 恢复失败后界面数据未错乱",
+      "detail": "1项/1项/1项"
+    },
+    {
+      "status": "PASS",
+      "name": "A40 全程无未处理的 Promise 异常",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "name": "A41 安全验收全程无控制台错误",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "name": "A42 关闭浏览器重新打开后数据仍保留",
+      "detail": "条数=3"
+    },
+    {
+      "status": "PASS",
+      "name": "A43 重新打开后首页统计正确",
+      "detail": ""
+    }
+  ]
+}

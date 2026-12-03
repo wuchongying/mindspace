@@ -1,0 +1,20 @@
+/* Phase 6 optional interface preferences.
+ * Purely additive body-class overrides. The default look is unchanged, and
+ * resetting these settings never touches a single business record. */
+
+body.reduce-motion *,
+body.reduce-motion *::before,
+body.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+body.high-contrast {
+  --ink-2: #3b4c6c;
+  --ink-3: #52627f;
+  --ink-4: #6a7b9a;
+  --line: #d7e2f4;
+  --line-strong: #c8d7ee;
+}

@@ -1,0 +1,93 @@
+/* MINDSPACE — design tokens
+   Direction: bright, light, modern B-end dashboard.
+   Flat pure colors only — no gradients, no glassmorphism, no dark tech styling.
+   The `--fun-*` / `--ease-pop` tokens are the extension point for future
+   playful touches (illustrations, stickers, micro-interactions). */
+
+:root {
+  /* Surfaces */
+  --paper: #f4f7fd;
+  --paper-deep: #e7edf9;
+  --sidebar: #ffffff;
+  --surface: #ffffff;
+  --surface-alt: #f7faff;
+
+  /* Ink — soft navy keeps the UI light instead of heavy black */
+  --ink: #1c2942;
+  --ink-2: #5b6b88;
+  --ink-3: #8d9ab2;
+  --ink-4: #b6c1d4;
+
+  /* Hairlines */
+  --line: #e6edf9;
+  --line-soft: #eff4fc;
+  --line-strong: #d9e3f4;
+
+  /* Primary — clean, bright blue */
+  --brand: #3b6cf6;
+  --brand-deep: #2a56da;
+  --brand-soft: #e9efff;
+  --brand-tint: #dce6ff;
+
+  /* Semantic palette — icon tiles, tags, progress bars, future fun elements */
+  --coral: #f87256;
+  --coral-deep: #e2593c;
+  --coral-soft: #fff0eb;
+  --amber: #f2a93b;
+  --amber-deep: #d98b1d;
+  --amber-soft: #fff6e4;
+  --mint: #21b987;
+  --mint-deep: #129a6d;
+  --mint-soft: #e3f8f0;
+  --violet: #8973ef;
+  --violet-deep: #6d55d8;
+  --violet-soft: #f0ecff;
+  --sky: #33a5e5;
+  --sky-deep: #1b87c6;
+  --sky-soft: #e6f5ff;
+  --pink: #ef6a9c;
+  --pink-soft: #ffecf4;
+
+  /* Extra bright accents reserved for future playful illustrations */
+  --fun-yellow: #ffd275;
+  --fun-lime: #7ee0bd;
+  --fun-lilac: #c4b5fd;
+
+  /* Compatibility aliases: every older component picks up the new palette */
+  --accent: var(--brand);
+  --accent-deep: var(--brand-deep);
+  --accent-soft: var(--brand-soft);
+  --accent-line: var(--brand-tint);
+  --sage: var(--mint);
+  --sage-soft: var(--mint-soft);
+  --slate: var(--sky);
+  --slate-soft: var(--sky-soft);
+
+  /* Type — local system stack only. These are exactly the faces the browser
+     already used as fallback when the external font request failed, so the
+     rendered UI is unchanged while startup no longer depends on the network. */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Microsoft YaHei', 'Hiragino Sans GB', sans-serif;
+  --font-latin: 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: var(--font-sans); /* kept only so no component falls back to Songti */
+
+  /* Geometry */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --shadow-card: 0 2px 6px rgba(31, 58, 120, 0.03), 0 12px 30px rgba(31, 58, 120, 0.055);
+  --shadow-card-hover: 0 4px 10px rgba(31, 58, 120, 0.05), 0 18px 40px rgba(31, 58, 120, 0.1);
+  --shadow-float: 0 24px 70px rgba(24, 48, 105, 0.2);
+
+  /* Layout */
+  --sidebar-w: 244px;
+  --topbar-h: 74px;
+  --content-max: 1280px;
+
+  /* Motion + future "fun" extension */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --fun-float-duration: 5s;
+  --fun-tilt: 9deg;
+}

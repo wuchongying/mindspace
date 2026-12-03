@@ -1,0 +1,370 @@
+{
+  "title": "第七阶段 / 六模块功能与跨模块联动",
+  "rows": [
+    {
+      "status": "PASS",
+      "name": "D1 首页三张统计卡与真实数据一致",
+      "detail": "1项/1项/1项"
+    },
+    {
+      "status": "PASS",
+      "name": "D2 笔记数量正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "D3 灵感数量正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "D4 最近笔记实时显示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "D5 最近灵感实时显示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "D6 今日重点含今日与逾期任务",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "D7 统计卡「今日任务」可跳转到任务模块",
+      "detail": "http://127.0.0.1:5199/tasks"
+    },
+    {
+      "status": "PASS",
+      "name": "D8 统计卡「进行中项目」可跳转到项目模块",
+      "detail": "http://127.0.0.1:5199/projects"
+    },
+    {
+      "status": "PASS",
+      "name": "D9 统计卡「已完成任务」可跳转到任务模块",
+      "detail": "http://127.0.0.1:5199/tasks?status=completed"
+    },
+    {
+      "status": "PASS",
+      "name": "D10 空数据状态统计为 0",
+      "detail": "0项/0项/0项"
+    },
+    {
+      "status": "PASS",
+      "name": "D11 空数据有明确引导",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T1 任务列表条数正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T2 新建弹窗正常打开",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T3 新建任务写入持久化数据",
+      "detail": "条数=4"
+    },
+    {
+      "status": "PASS",
+      "name": "T4 新建成功有操作反馈",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T5 新建任务优先级/截止日期正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T6 任务状态切换持久化",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T7 编辑任务生效",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T8 任务搜索命中",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T9 搜索无结果有友好提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T10 状态筛选可用",
+      "detail": "已完成条数=2"
+    },
+    {
+      "status": "PASS",
+      "name": "T11 删除有二次确认",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T12 取消删除不丢数据",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T13 确认删除生效",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "T14 已完成任务展示合理（划线样式）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P1 项目列表条数正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P2 项目进度与任务统计准确",
+      "detail": "2/0/1/1/0%"
+    },
+    {
+      "status": "PASS",
+      "name": "P3 项目详情列出关联任务",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P2b 任务状态变化后项目进度实时重算",
+      "detail": "2/1/1/0/50%"
+    },
+    {
+      "status": "PASS",
+      "name": "P4 新建项目持久化",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P5 项目状态变化实时反映在首页",
+      "detail": "首页进行中项目=2项"
+    },
+    {
+      "status": "PASS",
+      "name": "P6 删除项目后任务保留且解除关联",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P7 删除项目后笔记保留且解除关联",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P8 删除项目后灵感保留且解除关联",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "P9 已删除项目深链有友好提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N1 笔记列表条数正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N2 富文本格式保存后可恢复",
+      "detail": "<h2>QA 富文本标题</h2><p>QA <strong>加粗正文</strong>，用于验证格式恢复。</p>"
+    },
+    {
+      "status": "PASS",
+      "name": "N3 笔记关联项目显示正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N4 笔记搜索命中",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N5 搜索无结果有友好提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N6 分类筛选可用",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N7 收藏筛选可用",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N8 富文本编辑器可打开",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N9 新建笔记保存成功",
+      "detail": "笔记数=3"
+    },
+    {
+      "status": "PASS",
+      "name": "N10 编辑器内容写入正文",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N11 刷新后新建笔记仍可打开",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N12 编辑标题刷新后保持",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N13 编辑后富文本格式保留",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "N14 删除笔记生效",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I1 灵感列表条数正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I2 新建灵感持久化",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I3 新建灵感分类正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I4 灵感搜索命中",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I5 搜索无结果有友好提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I6 收藏筛选可用",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I7 转化弹窗自动带入灵感标题",
+      "detail": "QA-待转化灵感"
+    },
+    {
+      "status": "PASS",
+      "name": "I8 转化生成真实任务",
+      "detail": "任务数=4"
+    },
+    {
+      "status": "PASS",
+      "name": "I9 原灵感保留且标记已转化",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I10 任务 ID 关联正确",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I11 Tasks 模块同步出现转化任务",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I12 已转化灵感不重复转化",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I13 删除转化任务后灵感保留",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "I14 删除转化任务后有明确失效提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "S1 数据概况与业务数据一致",
+      "detail": "3/2/2/2/0"
+    },
+    {
+      "status": "PASS",
+      "name": "S2 一致性检查可执行",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "L1 创建任务后首页统计更新",
+      "detail": "今日任务=2项"
+    },
+    {
+      "status": "PASS",
+      "name": "L2 新项目出现在任务关联选项中",
+      "detail": "不关联项目/QA-联动项目/QA项目甲/QA项目乙"
+    },
+    {
+      "status": "PASS",
+      "name": "L3 删除项目后任务与笔记数量不变",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "L4 灵感转化后任务出现在统一数据源",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "L5 删除转化任务后灵感状态被正确处理",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "L6 失效关联可被一致性检查发现",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "L7 修改后刷新页面数据保持一致",
+      "detail": "4/2/2/2/0"
+    },
+    {
+      "status": "PASS",
+      "name": "C1 全流程无控制台错误",
+      "detail": "[]"
+    }
+  ]
+}

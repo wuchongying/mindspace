@@ -1,0 +1,235 @@
+{
+  "title": "第八阶段 / 笔记图片预览与缩放",
+  "rows": [
+    {
+      "status": "PASS",
+      "name": "V1 正文图片已从 IndexedDB 正确 hydrate",
+      "detail": "[{\"id\":\"qa-big-image\",\"src\":\"blob:\"},{\"id\":\"qa-small-image\",\"src\":\"blob:\"},{\"id\":\"qa-tall-image\",\"src\":\"blob:\"}]"
+    },
+    {
+      "status": "PASS",
+      "name": "V2 缺失图片显示为占位而非破图",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V3 悬停时光标显示可点击反馈",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V4 只读态单击图片打开预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V5 预览层 fixed 且层级高于所有弹窗（>100）",
+      "detail": "{\"z\":200,\"position\":\"fixed\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "V6 预览图片保持原始宽高比不拉伸",
+      "detail": "{\"w\":976,\"h\":732,\"nw\":1600,\"nh\":1200,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/5f792f05-cff3-43f2-b5ba-cadf0cde530b\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "V7 初始适应屏幕，未超出可视区域",
+      "detail": "{\"box0\":{\"w\":976,\"h\":732,\"nw\":1600,\"nh\":1200,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/5f792f05-cff3-43f2-b5ba-cadf0cde530b\"},\"vp\":{\"width\":1440,\"height\":900}}"
+    },
+    {
+      "status": "PASS",
+      "name": "V8 预览使用独立 blob: 地址",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V9 当前缩放比例显示正确",
+      "detail": "61% / 61%"
+    },
+    {
+      "status": "PASS",
+      "name": "V10 打开预览时背景禁止滚动",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V11 工具栏放大按钮逐级放大",
+      "detail": "61% -> 76%"
+    },
+    {
+      "status": "PASS",
+      "name": "V12 工具栏缩小按钮逐级缩小",
+      "detail": "76% -> 61%"
+    },
+    {
+      "status": "PASS",
+      "name": "V13 鼠标滚轮向上放大",
+      "detail": "61% -> 76%"
+    },
+    {
+      "status": "PASS",
+      "name": "V14 鼠标滚轮向下缩小",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V15 预览内双击图片放大一级",
+      "detail": "76%"
+    },
+    {
+      "status": "PASS",
+      "name": "V16 连续快速缩放有最大/最小边界且状态正常",
+      "detail": "max=400% min=24%"
+    },
+    {
+      "status": "PASS",
+      "name": "V17 放大超出可视区时图片变为可拖拽",
+      "detail": "{\"zoomed\":{\"w\":1489,\"h\":1117,\"nw\":1600,\"nh\":1200,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/5f792f05-cff3-43f2-b5ba-cadf0cde530b\"},\"vp\":{\"width\":1440,\"height\":900}}"
+    },
+    {
+      "status": "PASS",
+      "name": "V18 鼠标拖拽可平移查看不同区域",
+      "detail": "translate(0px, 0px) -> translate(24.6289px, 108.472px)"
+    },
+    {
+      "status": "PASS",
+      "name": "V19 拖拽有边界保护，图片不会移出可视区",
+      "detail": "{\"transform\":\"translate(24.6289px, 108.472px)\",\"maxX\":24.5,\"maxY\":108.5}"
+    },
+    {
+      "status": "PASS",
+      "name": "V20 适应屏幕恢复完整展示并回到居中",
+      "detail": "61% translate(0px, 0px)"
+    },
+    {
+      "status": "PASS",
+      "name": "V21 一键恢复按钮回到初始尺寸",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V22 ESC 可关闭预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V23 关闭后恢复背景滚动",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V24 右上角关闭按钮可关闭预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V25 工具栏关闭按钮可关闭预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V26 点击图片以外遮罩可关闭预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V27 全部预览操作未修改笔记内容（无自动保存）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V28 只读态双击图片以放大尺寸打开",
+      "detail": "95% vs 61%"
+    },
+    {
+      "status": "PASS",
+      "name": "V28b 竖版图片比例正确且不超出可视区",
+      "detail": "{\"w\":183,\"h\":732,\"nw\":300,\"nh\":1200,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/2c078aa0-9bf6-4d6f-9c51-a31b41d90849\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "V29 编辑态图片节点仍正常渲染",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V30 编辑态单击只选中节点、不打开预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V31 编辑态双击图片打开同一套预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V32 编辑态 ESC 关闭预览且不误触发离开弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V33 预览操作不触发编辑器内容修改 / 自动保存",
+      "detail": "已保存 / drafts=0"
+    },
+    {
+      "status": "PASS",
+      "name": "V33b 真实输入仍会正确标记为未保存（回归）",
+      "detail": "有未保存的更改"
+    },
+    {
+      "status": "PASS",
+      "name": "V33c 编辑器内删除图片仍正常且被识别为真实编辑",
+      "detail": "4 -> 3 / 有未保存的更改"
+    },
+    {
+      "status": "PASS",
+      "name": "V34 图片资源丢失时正文显示占位提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V35 IndexedDB 读取异常时预览显示明确错误",
+      "detail": "含中文错误提示"
+    },
+    {
+      "status": "PASS",
+      "name": "V36 快速连续打开/关闭多张图片无异常",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V37 快速切换后显示的是最后点击的图片（无错乱）",
+      "detail": "{\"w\":64,\"h\":64,\"nw\":32,\"nh\":32,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/2b6e6bf2-e10f-410f-be44-f864fcee386d\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "V38 小尺寸图片也允许放大",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "V39 窗口尺寸变化后重新适应且不超出新窗口",
+      "detail": "{\"w\":64,\"h\":64,\"nw\":32,\"nh\":32,\"transform\":\"translate(0px, 0px)\",\"src\":\"blob:http://127.0.0.1:5199/2b6e6bf2-e10f-410f-be44-f864fcee386d\"}"
+    },
+    {
+      "status": "PASS",
+      "name": "V40 手机视口下工具栏完整可见",
+      "detail": "{\"left\":65,\"right\":325,\"bottom\":828}"
+    },
+    {
+      "status": "PASS",
+      "name": "V41 多次开关后无 Object URL 泄漏",
+      "detail": "{\"created\":10,\"revoked\":8,\"live\":2}"
+    },
+    {
+      "status": "PASS",
+      "name": "V42 全程无未处理 Promise 异常",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "name": "V43 全程无控制台错误",
+      "detail": "[]"
+    }
+  ]
+}

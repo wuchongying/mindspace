@@ -1,0 +1,170 @@
+{
+  "title": "视觉交互与响应式验收",
+  "rows": [
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · 10 个页面无横向溢出",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · 卡片未越出可视边界",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · 弹窗与提交按钮在可视区内",
+      "detail": "{\"left\":700,\"right\":1220,\"top\":213,\"bottom\":867,\"submitBottom\":841,\"submitRight\":1190}"
+    },
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · Esc 可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · 点击遮罩可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1920×1080 桌面 · 取消按钮可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · 10 个页面无横向溢出",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · 卡片未越出可视边界",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · 弹窗与提交按钮在可视区内",
+      "detail": "{\"left\":423,\"right\":943,\"top\":57,\"bottom\":711,\"submitBottom\":685,\"submitRight\":913}"
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · Esc 可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · 点击遮罩可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1366×768 笔记本 · 取消按钮可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 10 个页面无横向溢出",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 卡片未越出可视边界",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 弹窗与提交按钮在可视区内",
+      "detail": "{\"left\":252,\"right\":772,\"top\":57,\"bottom\":711,\"submitBottom\":685,\"submitRight\":742}"
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · Esc 可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 点击遮罩可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 取消按钮可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 小屏提供导航开关",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 导航抽屉可打开",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "1024×768 平板 · 导航抽屉可关闭",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 10 个页面无横向溢出",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 卡片未越出可视边界",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 弹窗与提交按钮在可视区内",
+      "detail": "{\"left\":16,\"right\":374,\"top\":91,\"bottom\":753,\"submitBottom\":733,\"submitRight\":354}"
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · Esc 可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 点击遮罩可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 取消按钮可关闭弹窗",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 小屏提供导航开关",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 导航抽屉可打开",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "390×844 手机 · 导航抽屉可关闭",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "手机端搜索无结果有友好提示",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "手机端空状态有引导按钮",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "视觉验收全程无控制台错误 / 失败资源",
+      "detail": "[]"
+    }
+  ]
+}

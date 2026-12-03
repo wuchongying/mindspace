@@ -1,0 +1,48 @@
+{
+  "name": "mindspace",
+  "version": "0.6.0",
+  "private": false,
+  "type": "module",
+  "description": "MINDSPACE — a personal workspace for ideas and work.",
+  "license": "MIT",
+  "keywords": [
+    "vue3",
+    "vite",
+    "typescript",
+    "pinia",
+    "tiptap",
+    "local-first",
+    "offline-first",
+    "personal-workspace",
+    "notes",
+    "task-manager"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.33.1",
+    "@tiptap/extension-image": "^3.33.1",
+    "@tiptap/extension-placeholder": "^3.33.1",
+    "@tiptap/pm": "^3.33.1",
+    "@tiptap/starter-kit": "^3.33.1",
+    "@tiptap/vue-3": "^3.33.1",
+    "fflate": "^0.8.2",
+    "pinia": "^3.0.3",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.3",
+    "vue-tsc": "^3.0.7"
+  }
+}

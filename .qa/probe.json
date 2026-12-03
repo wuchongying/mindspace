@@ -1,0 +1,3098 @@
+{
+  "/": {
+    "title": "让今天的工作，更有条理。",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "快速新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-check",
+        "text": "",
+        "placeholder": "",
+        "aria": "将「QA-今日任务A」标记为已完成",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-check",
+        "text": "",
+        "placeholder": "",
+        "aria": "将「QA-逾期任务B」标记为已完成",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "textarea",
+        "id": "idea-input",
+        "cls": "field idea__input",
+        "text": "",
+        "placeholder": "此刻想到了什么？先记下来……",
+        "aria": "",
+        "type": "",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item is-active",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link welcome__jump",
+        "text": "查看今日重点",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "#today-focus"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link",
+        "text": "查看全部",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link",
+        "text": "查看全部",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "note-row",
+        "text": "QA笔记-富文本QA 富文本标题 QA 加粗正文，用于验证格式恢复。技术学习·今天 14:38",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-rich"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "note-row",
+        "text": "QA笔记-纯文本QA 纯文本正文，用于搜索验证。未分类·11 月 14 日",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-plain"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link",
+        "text": "全部笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link",
+        "text": "查看全部",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "project-row__link",
+        "text": "QA项目甲有两条关联任务0%",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "project-row__link",
+        "text": "QA项目乙无关联任务，手动进度40%",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-beta"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "text-link",
+        "text": "全部灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "idea__link",
+        "text": "QA-待转化灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas/i-open"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "idea__link",
+        "text": "QA-已转化灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas/i-conv"
+      }
+    ]
+  },
+  "/tasks": {
+    "title": "任务管理",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary tasks-head__create",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab is-active",
+        "text": "全部任务 3",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "待办 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "进行中 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "已完成 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-card__check",
+        "text": "",
+        "placeholder": "",
+        "aria": "完成「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-card__check",
+        "text": "",
+        "placeholder": "",
+        "aria": "完成「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-card__check",
+        "text": "",
+        "placeholder": "",
+        "aria": "重新打开「QA-已完成任务C」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-已完成任务C」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-已完成任务C」",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "id": "priority-filter",
+        "cls": "filter-select__input",
+        "text": "全部优先级高优先级 中优先级 低优先级",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "input",
+        "id": "task-search",
+        "cls": "filter-search__input",
+        "text": "",
+        "placeholder": "搜索任务标题或描述",
+        "aria": "",
+        "type": "search",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "status-t-today",
+        "cls": "status-pill__select",
+        "text": "待办进行中已完成",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "status-t-overdue",
+        "cls": "status-pill__select",
+        "text": "待办进行中已完成",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "status-t-done",
+        "cls": "status-pill__select",
+        "text": "待办进行中已完成",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item is-active",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      }
+    ]
+  },
+  "/projects": {
+    "title": "项目管理",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary projects-head__create",
+        "text": "新建项目",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab is-active",
+        "text": "全部状态 2",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "计划中 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "进行中 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "已完成 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "filter-tab",
+        "text": "已暂停 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA项目甲」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA项目甲」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA项目乙」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA项目乙」",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "id": "project-progress-filter",
+        "cls": "filter-select__input",
+        "text": "全部进度尚未开始 · 0%推进中 · 1–99%已完成 · 100%",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "project-sort",
+        "cls": "filter-select__input",
+        "text": "最近更新最近创建最早创建按名称",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "input",
+        "id": "project-search",
+        "cls": "filter-search__input",
+        "text": "",
+        "placeholder": "搜索项目名称或描述",
+        "aria": "",
+        "type": "search",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item is-active",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "project-card__title",
+        "text": "QA项目甲",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "查看详情",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "project-card__title",
+        "text": "QA项目乙",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-beta"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "查看详情",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-beta"
+      }
+    ]
+  },
+  "/projects/p-alpha": {
+    "title": "QA项目甲",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "编辑项目信息",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-hero__delete",
+        "text": "删除项目",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "关联已有任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-card__check",
+        "text": "",
+        "placeholder": "",
+        "aria": "完成「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-今日任务A」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "unlink-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "解除「QA-今日任务A」与项目的关联",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "task-card__check",
+        "text": "",
+        "placeholder": "",
+        "aria": "完成「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-逾期任务B」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "unlink-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "解除「QA-逾期任务B」与项目的关联",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "id": "status-t-today",
+        "cls": "status-pill__select",
+        "text": "待办进行中已完成",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "status-t-overdue",
+        "cls": "status-pill__select",
+        "text": "待办进行中已完成",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item is-active",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail__back",
+        "text": "返回项目列表",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "关联灵感 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas?project=p-alpha"
+      }
+    ]
+  },
+  "/projects/p-beta": {
+    "title": "QA项目乙",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "编辑项目信息",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-hero__delete",
+        "text": "删除项目",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "关联已有任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "关联已有任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item is-active",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail__back",
+        "text": "返回项目列表",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "关联灵感 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas?project=p-beta"
+      }
+    ]
+  },
+  "/notes": {
+    "title": "知识笔记",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary notes-head__create",
+        "text": "新建笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab is-active",
+        "text": "全部笔记 2",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab",
+        "text": "工作记录 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab",
+        "text": "技术学习 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab",
+        "text": "项目资料 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab",
+        "text": "灵感想法 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab",
+        "text": "生活记录 0",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-tab cat-tab--muted",
+        "text": "未分类 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "cat-bar__manage",
+        "text": "管理分类",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "fav-toggle",
+        "text": "仅看收藏 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn is-on",
+        "text": "",
+        "placeholder": "",
+        "aria": "取消收藏「QA笔记-富文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "置顶「QA笔记-富文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA笔记-富文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA笔记-富文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "收藏「QA笔记-纯文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "置顶「QA笔记-纯文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA笔记-纯文本」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA笔记-纯文本」",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "id": "filter-note-search",
+        "cls": "filter-search__input",
+        "text": "",
+        "placeholder": "搜索笔记标题、正文或标签",
+        "aria": "",
+        "type": "search",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-note-tag",
+        "cls": "filter-select__input",
+        "text": "全部标签验收qa",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-note-project",
+        "cls": "filter-select__input",
+        "text": "全部项目未关联项目QA项目甲QA项目乙",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-note-sort",
+        "cls": "filter-select__input",
+        "text": "最近更新最近创建最早创建按标题",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item is-active",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "note-card__title",
+        "text": "QA笔记-富文本",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-rich"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "note-card__project",
+        "text": "QA项目甲",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "查看笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-rich"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "note-card__title",
+        "text": "QA笔记-纯文本",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-plain"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "查看笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes/n-plain"
+      }
+    ]
+  },
+  "/notes/new": {
+    "title": "",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "editor-bar__back",
+        "text": "返回笔记列表",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "取消",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "保存笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__btn--wide is-active",
+        "text": "正文",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "H1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "H2",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "H3",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__text rte__text--bold",
+        "text": "B",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__text rte__text--italic",
+        "text": "I",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__text rte__text--strike",
+        "text": "S",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__text rte__text--underline",
+        "text": "U",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn rte__btn--image",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "rte__btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "switch-item",
+        "text": "收藏",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "switch-item",
+        "text": "置顶",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "id": "editor-title",
+        "cls": "editor-title",
+        "text": "",
+        "placeholder": "给这篇笔记起个标题…",
+        "aria": "",
+        "type": "text",
+        "href": ""
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "cls": "sr-only",
+        "text": "",
+        "placeholder": "",
+        "aria": "",
+        "type": "file",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "editor-category",
+        "cls": "field",
+        "text": "未分类工作记录技术学习项目资料灵感想法生活记录",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "editor-project",
+        "cls": "field",
+        "text": "不关联项目QA项目甲QA项目乙",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "input",
+        "id": "editor-tag-input",
+        "cls": "tag-editor__input",
+        "text": "",
+        "placeholder": "输入标签后按回车",
+        "aria": "",
+        "type": "text",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item is-active",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      }
+    ]
+  },
+  "/notes/n-rich": {
+    "title": "QA笔记-富文本",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "detail-meta__unlink",
+        "text": "解除关联（保留笔记）",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "编辑笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-action is-on",
+        "text": "取消收藏",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-action",
+        "text": "置顶",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-hero__delete",
+        "text": "删除笔记",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item is-active",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail__back",
+        "text": "返回笔记列表",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail-meta__project",
+        "text": "QA项目甲",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      }
+    ]
+  },
+  "/ideas": {
+    "title": "灵感收集",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary ideas-head__create",
+        "text": "新建灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-tab is-active",
+        "text": "全部灵感 2",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-tab",
+        "text": "最近记录 2",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-tab",
+        "text": "我的收藏 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-tab",
+        "text": "已转化任务 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-tab",
+        "text": "未转化灵感 1",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-bar__manage",
+        "text": "管理分类",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary btn--sm",
+        "text": "转为任务",
+        "placeholder": "",
+        "aria": "将「QA-待转化灵感」转为任务",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "收藏「QA-待转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-待转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-待转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "idea-card__reconvert",
+        "text": "重新转化",
+        "placeholder": "",
+        "aria": "重新转化「QA-已转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn is-on",
+        "text": "",
+        "placeholder": "",
+        "aria": "取消收藏「QA-已转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn",
+        "text": "",
+        "placeholder": "",
+        "aria": "编辑「QA-已转化灵感」",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "icon-btn icon-btn--danger",
+        "text": "",
+        "placeholder": "",
+        "aria": "删除「QA-已转化灵感」",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "id": "filter-idea-search",
+        "cls": "filter-search__input",
+        "text": "",
+        "placeholder": "搜索灵感标题、正文或标签",
+        "aria": "",
+        "type": "search",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-idea-category",
+        "cls": "filter-select__input",
+        "text": "全部分类工作想法（1） 产品创意（0） 设计灵感（0） 学习记录（0） 生活记录（0） 其他（0",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-idea-tag",
+        "cls": "filter-select__input",
+        "text": "全部标签qa",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-idea-project",
+        "cls": "filter-select__input",
+        "text": "全部项目未关联项目QA项目甲QA项目乙",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "select",
+        "id": "filter-idea-sort",
+        "cls": "filter-select__input",
+        "text": "最近更新最近创建最早创建按标题",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item is-active",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "idea-card__title",
+        "text": "QA-待转化灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas/i-open"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "idea-card__project",
+        "text": "QA项目甲",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "idea-card__title",
+        "text": "QA-已转化灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas/i-conv"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "查看任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      }
+    ]
+  },
+  "/ideas/i-open": {
+    "title": "QA-待转化灵感",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "detail-meta__unlink",
+        "text": "解除关联（保留灵感）",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "转为任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "编辑灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-action",
+        "text": "收藏",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet detail-hero__delete",
+        "text": "删除灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item is-active",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item nav-item--settings",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail__back",
+        "text": "返回灵感列表",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "detail-meta__project",
+        "text": "QA项目甲",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects/p-alpha"
+      }
+    ]
+  },
+  "/settings": {
+    "title": "系统设置",
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "sidenav__close",
+        "text": "",
+        "placeholder": "",
+        "aria": "关闭导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "quick-item",
+        "text": "新增任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "topbar__menu",
+        "text": "",
+        "placeholder": "",
+        "aria": "打开导航",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "新建任务",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "text": "导出全部数据",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet",
+        "text": "导入备份数据",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "backup__info-link",
+        "text": "查看数据存储说明",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "运行检查",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "switch",
+        "text": "",
+        "placeholder": "",
+        "aria": "减弱界面动效",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "switch",
+        "text": "",
+        "placeholder": "",
+        "aria": "高对比文本",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "恢复默认界面设置",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--quiet btn--sm",
+        "text": "清理无效缓存",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "cls": "prefs__link",
+        "text": "查看数据存储说明",
+        "placeholder": "",
+        "aria": "",
+        "type": "button",
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "id": "",
+        "cls": "sr-only",
+        "text": "",
+        "placeholder": "",
+        "aria": "选择备份 ZIP 文件",
+        "type": "file",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active nav-item",
+        "text": "总览OVERVIEW",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "任务TASKS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/tasks"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "项目PROJECTS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/projects"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "笔记NOTES",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/notes"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "nav-item",
+        "text": "灵感IDEAS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/ideas"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active quick-item",
+        "text": "记录灵感",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/#idea-capture"
+      },
+      {
+        "tag": "a",
+        "id": "",
+        "cls": "router-link-active router-link-exact-active nav-item nav-item--settings is-active",
+        "text": "设置SETTINGS",
+        "placeholder": "",
+        "aria": "",
+        "type": "",
+        "href": "/settings"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+# ---- dependencies / build output ----
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# ---- editor / OS ----
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# ---- WorkBuddy workspace metadata (not project source) ----
+.workbuddy
+
+# ---- local agent scratch ----
+.claude
+.cursor
+
+# ---- QA automation: keep the scripts + result fixtures, drop the heavy
+#      browser profiles / downloaded backups / temp files they produce ----
+.qa/profiles/
+.qa/downloads/
+.qa/downloads-*/
+.qa/tmp/
+.qa/backup-src/
+.qa/backup-src-p9/
+.qa/*.log
+
+# ---- phase delivery reports (kept locally, not published) ----
+MINDSPACE-第七阶段-全系统验收报告.md
+MINDSPACE-第八阶段-图片预览与缩放交付说明.md
+
+# ---- local env ----
+.env
+.env.*
+!.env.example

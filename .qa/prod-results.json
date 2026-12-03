@@ -1,0 +1,125 @@
+{
+  "title": "生产构建与路由验收",
+  "rows": [
+    {
+      "status": "PASS",
+      "name": "R / 返回 200/304 且正常渲染",
+      "detail": "status=304"
+    },
+    {
+      "status": "PASS",
+      "name": "R /tasks 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /projects 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /projects/p-alpha 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /notes 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /notes/n-rich 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /notes/new 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /ideas 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /ideas/i-open 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R /settings 返回 200/304 且正常渲染",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R11 未知路由回退到首页",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "R12 设置页懒加载 chunk 加载成功",
+      "detail": "[{\"name\":\"NoteEditorView-GkTfyDnW.js\",\"status\":200},{\"name\":\"SettingsView-7OKzafwH.js\",\"status\":200}]"
+    },
+    {
+      "status": "PASS",
+      "name": "R13 富文本编辑器懒加载 chunk 加载成功",
+      "detail": "[{\"name\":\"NoteEditorView-GkTfyDnW.js\",\"status\":200},{\"name\":\"SettingsView-7OKzafwH.js\",\"status\":200}]"
+    },
+    {
+      "status": "PASS",
+      "name": "R14 favicon 静态资源路径正确",
+      "detail": "status=200"
+    },
+    {
+      "status": "PASS",
+      "name": "R15 生产环境统计卡深链跳转正常",
+      "detail": "http://localhost:4173/tasks?status=completed"
+    },
+    {
+      "status": "PASS",
+      "name": "R16 生产环境 query 预置筛选生效",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "R17 生产环境笔记保存成功",
+      "detail": "http://localhost:4173/notes"
+    },
+    {
+      "status": "PASS",
+      "name": "R17b 生产环境图片引用写入正文",
+      "detail": "<p>QA 生产环境正文，用于验证富文本保存。</p><img data-image-id=\"img-mwyqzoga-1-5hd5bu\" src=\"mindspace:image/img-mwyqzoga-1-5hd5bu\" alt=\"q"
+    },
+    {
+      "status": "PASS",
+      "name": "R18 生产环境笔记图片可正常加载",
+      "detail": "blob:http://localhost:4173/c10817f8-784f-41b0-b2b5-9fbf5ec68"
+    },
+    {
+      "status": "PASS",
+      "name": "R18b 生产环境可打开图片预览层",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "R18c 生产环境预览缩放可用",
+      "detail": "200% -> 250%"
+    },
+    {
+      "status": "PASS",
+      "name": "R18d 生产环境 ESC 可关闭图片预览",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "R19 生产环境 ZIP 备份可导出",
+      "detail": "备份已导出：MINDSPACE_Backup_2026-11-27_165715.zip包含 3 项任务、2 个项目、3 篇笔记、2 条灵感与 1 个图片资源。"
+    },
+    {
+      "status": "PASS",
+      "name": "R20 生产环境无控制台错误 / 资源加载失败",
+      "detail": "[]"
+    }
+  ]
+}

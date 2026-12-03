@@ -1,0 +1,51 @@
+{
+  "sourceFileCount": 106,
+  "vueComponentCount": 65,
+  "unreferencedComponents": [],
+  "declaredDependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-image",
+    "@tiptap/extension-placeholder",
+    "@tiptap/pm",
+    "@tiptap/starter-kit",
+    "@tiptap/vue-3",
+    "fflate",
+    "pinia",
+    "vue",
+    "vue-router"
+  ],
+  "unusedDependencyCandidates": [
+    "@tiptap/pm"
+  ],
+  "voidCalls": [
+    "load",
+    "insertFiles",
+    "pruneUnusedImages",
+    "router.push",
+    "router.replace",
+    "refreshImageCount",
+    "computeReport"
+  ],
+  "consoleCalls": [
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn(",
+    "console.warn("
+  ],
+  "listeners": {
+    "addEventListener": 16,
+    "removeEventListener": 14,
+    "setTimeout": 7,
+    "clearTimeout": 7
+  },
+  "tsIgnores": 0,
+  "deepWatchers": 6
+}
